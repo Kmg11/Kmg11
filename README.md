@@ -6,6 +6,17 @@ I am a Senior Software Engineer with over 4 years of experience building secure,
 
 ---
 
+### 🚀 Featured Open Source Project
+
+### [🔍 HoverText](https://github.com/Kmg11/HoverText)
+> **Windows Desktop Accessibility Utility**  
+> An open-source desktop tool built to improve screen readability for low-vision users, seniors, and anyone experiencing eye strain. Simply press **Left Control** and hover over any text to instantly zoom in and display it in a clean, legible window. Available on the **Microsoft Store**.
+
+[![Microsoft Store Badge](https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white)](https://kmg11.github.io/HoverText/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kmg11/HoverText)
+
+---
+
 ### 🛠️ Tech Stack
 
 <div align="left">
